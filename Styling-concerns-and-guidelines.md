@@ -12,7 +12,7 @@ Looking at various styling practices, here's what we should do to ensure what we
 - When making global classes, use "!important" on all properties. If using pseudo-elements (example: :hover or :before) or media queries, declare these after the root declarations. 
 
 ## New cascade: 
-`-- Global classes, SCSS variables, breakpoints (!important)`
+`-- Global classes, SCSS variables, breakpoints (!important)
 `------ Component level styling (IDs and nesting)`
 `------------ Vuetify's styling`
 
