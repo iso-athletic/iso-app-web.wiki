@@ -1,4 +1,4 @@
-## Concern: 
+## Concerns: 
 Custom styling Vuetify is unreliable because styling in local development environment defers from deployed environment.
 - Vuetify classes (which can be seen when inspecting element in local development) disappear at production by design of Vuetify (examples: .v-datatable, .v-input). Do not use Vuetify classes for styling.
 - Vuetify adds certain styling inline after build. We probably can't address this, so let's just hope they're being sensible about how they use this.
